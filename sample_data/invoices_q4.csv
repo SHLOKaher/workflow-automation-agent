@@ -1,0 +1,17 @@
+invoice_id,vendor,department,amount,due_date,status,approver
+INV-2026-101,Apex Cloud Systems,Engineering,4250.00,2026-12-20,Approved,M. Chen
+INV-2026-102,Vanguard Logistics,Operations,14850.00,2026-11-18,Pending,R. Patel
+INV-2026-103,Northstar Security,IT,3100.00,2026-12-28,Approved,M. Chen
+INV-2026-104,Brightline Media,Marketing,6800.00,2026-10-30,Overdue,S. Gomez
+INV-2026-104,Brightline Media,Marketing,6800.00,2026-12-15,Pending,S. Gomez
+INV-2026-105,,Operations,2950.00,2026-12-22,Pending,R. Patel
+INV-2026-106,Solstice Analytics,Data,22400.00,2026-12-18,Approved,A. Novak
+INV-2026-107,Harbor Legal LLP,Legal,8900.00,2026-11-05,,K. Brooks
+INV-2026-108,Cobalt Hardware,IT,1750.50,2026-12-30,Approved,M. Chen
+INV-2026-109,Meridian Staffing,HR,11200.50,2026-12-12,Pending,J. Wright
+INV-2026-110,Redwood Catering,Facilities,940.00,2026-12-19,Approved,R. Patel
+INV-2026-111,Keystone Freight,Operations,TBD,2026-12-24,Pending,R. Patel
+INV-2026-112,Summit Design Co,Product,5400.00,pending-date,,S. Gomez
+INV-2026-113,Orion Cloud Hosting,Engineering,7800.00,2026-12-29,Approved,M. Chen
+INV-2026-114,Vertex Consulting,Finance,13600.00,2026-11-25,Pending,A. Novak
+INV-2026-115,Clearwater Travel,Sales,2180.00,2026-12-27,Approved,J. Wright
